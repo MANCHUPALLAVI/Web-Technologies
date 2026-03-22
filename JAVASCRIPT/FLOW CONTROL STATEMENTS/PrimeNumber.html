@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        function main()
+        {
+            /*let n = 5;
+            let c = 0;
+            if(n < 2)
+            {
+                console.log(`${n} is not a prime`);
+                return;
+            }
+            for(let i=1;i<=n;i++)
+            {
+                if(n % i == 0)
+                {
+                    console.log(i);
+                    c++;
+                }
+            }
+            console.log("Count of Factors is "+c);
+            if(c == 2)
+               console.log(`${n} is a prime`);
+            else
+               console.log(`${n} is not a prime`);*/
+
+            //2nd Approach
+            let n = 2;
+            if(n < 2)
+            {
+                console.log(`${n} is not a prime`);
+                return;
+            }
+            for(let i=2;i<Math.trunc(n/2);i++)
+            {
+                if(n % i == 0)
+                {
+                    console.log(`${n} is not a prime`);
+                    return;
+                }
+            }
+            console.log(`${n} is a prime`);
+        }
+        main();
+    </script>
+</head>
+<body>
+    <h1>Flow Control Statements</h1>    
+</body>
+</html>

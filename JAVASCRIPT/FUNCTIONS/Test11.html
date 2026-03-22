@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        "use strict"
+        function printMsg()
+        {
+            console.log(this);
+            let greetMsg = () =>
+            {
+               console.log(this); 
+            }
+             greetMsg();
+        }
+        printMsg();
+    </script>
+</head>
+<body>
+    <h1>Js Functions</h1>    
+</body>
+</html>

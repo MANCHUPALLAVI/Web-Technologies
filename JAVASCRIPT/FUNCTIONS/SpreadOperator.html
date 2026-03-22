@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        //copying object properties
+        let laysMore = {id:101,pName:"lays",price:9};
+        console.log(laysMore);
+
+        let laysDmart = {...laysMore,price:8};
+        console.log(laysDmart);
+
+        //Merging arrays
+        let num1 = [1,2,3];
+        let num2 = [4,5,6];
+        let nums = [...num1,...num2];
+        console.log(nums);
+
+        //Passing array inti functional argument
+        let maxVal = Math.max(...nums);
+        console.log(maxVal);
+        
+    </script>
+</head>
+<body>
+    <h1>Js functions</h1>    
+</body>
+</html>
+

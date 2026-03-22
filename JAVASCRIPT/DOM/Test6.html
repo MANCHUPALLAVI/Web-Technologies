@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <h1 id = "h">Hello World</h1>
+    <button onclick="change('red')">red</button>
+    <button onclick="change('blue')">blue</button>
+    <button onclick="change('orange')">orange</button>
+    <button onclick="change('pink')">pink</button>
+    <button onclick="change('green')">green</button>
+    <button onclick="change('yellow')">yellow</button>
+    <!-- Script Code -->
+     <script>
+       let hTag = document.querySelector('#h');
+       function change(clr)
+       {
+          //hTag.style.color = clr;
+          hTag.style.backgroundColor = clr;
+       }
+     </script>
+</body>
+</html>

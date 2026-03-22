@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        function main()
+        {
+            let a = 20;
+            function m1()
+            {
+                let b = 20;
+                console.log(a);
+            }
+            let n = m1;
+            return n;
+            //return m1;
+        }
+        let retVal = main();
+        console.log(retVal);//m1 function
+        retVal();//m1 is called
+    </script>
+</head>
+<body>
+    <h1>Js functions</h1>    
+</body>
+</html>

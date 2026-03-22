@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+    function Student(sid,sname,birthYear)
+    {
+        this.sid = sid;
+        this.sname = sname;
+        this.birthYear = birthYear;
+    }
+    let s1 = new Student(101,"Pavani",2003);
+    console.log(s1);
+    console.log(s1.sid);
+    console.log(Student.prototype);
+
+    Student.prototype.city = "Bangalore";
+    Student.prototype.calcAge = function()
+    {
+        let age = 2025 - this.birthYear;
+        console.log("Age="+age);
+    };
+
+    console.log(Student.prototype);
+    console.log(s1.city);
+    s1.calcAge();
+
+    let e1 = {id : 101, ename : "Keerthi"};
+    console.log(e1.city);
+    </script>
+</head>
+<body>
+    <h1>Js OOPS</h1>    
+</body>
+</html>

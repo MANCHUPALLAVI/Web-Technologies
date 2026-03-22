@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        let s1 = {id : 101, sname : "Pallavi", birthYear : 2003};
+        let s2 = {id : 102, sname : "Pavani", birthYear : 2004};
+        function calcAge()
+        {
+            console.log(this);
+            console.log(this.birthYear);
+            let age = 2025 - this.birthYear;
+            console.log("Age="+age);
+        }
+        calcAge();
+        calcAge.call(s1);
+        calcAge.call(s2);
+
+        calcAge.apply(s1);
+        
+        let retFn = calcAge.bind(s1);
+        retFn();
+    </script>
+</head>
+<body>
+    <h1>Js OOPS</h1>    
+</body>
+</html>

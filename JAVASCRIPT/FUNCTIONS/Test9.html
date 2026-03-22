@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        "use strict"
+        let n = 10;
+        console.log(this);
+        function main()
+        {
+            console.log("main is executing");
+            console.log(this);
+        }
+        main();
+        let m1 = function()
+        {
+            console.log("m1 is executing");
+            console.log(this);
+        }
+        m1();
+    </script>
+</head>
+<body>
+    <h1>Js functions</h1>    
+</body>
+</html>

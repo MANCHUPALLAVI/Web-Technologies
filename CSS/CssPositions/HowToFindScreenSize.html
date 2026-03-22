@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+        }
+        .d1{
+            height: 100px;
+            width: 547px;
+            background-color: yellow;
+        }
+        .d3{
+            height: 50px;
+            width: 50%;
+            background-color: blue;
+        }
+        .d2{
+            height: 100px;
+            width: 547px;
+            background-color: red;
+        }
+    </style>
+</head>
+<body>
+    <h1>ScreenSize : <span></span>px</h1>
+    <div class="d1">
+        <div class="d3"></div>
+    </div>
+    <div class="d2"></div>
+    <script>
+        let spanTag=document.querySelector('span');
+        console.log(spanTag);
+        let size = 0;
+        spanTag.textContent = size;
+        spanTag.addEventListener('resize', function()
+        {
+            let ScreenSize = window.innerWidth;
+            spanTag.textContent = size;
+            console.log(window.innerWidth);
+        })
+    </script> 
+</body>
+</html>

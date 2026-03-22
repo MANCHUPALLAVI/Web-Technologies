@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html>
+<head>
+        <link rel = "stylesheet" href = "../../fontawesome/fontawesome-free-7.1.0-web/css/all.css">
+        <title>Jspiders</title>
+        <style>
+        *
+        {
+            margin: 0px;
+        }
+        body
+        {
+            background-color: rgb(247, 241, 241);
+        }
+        nav
+        {
+            background-color: white;
+            padding: 25px;
+            text-align: center;
+            box-shadow: 0px 0px 20px gray;
+        }
+        a
+        {
+            margin-right: 50px;
+            text-decoration: none;
+            font-size: 20px;
+            font-family: cursive;
+            color: black;
+        }
+        a:hover
+        {
+            box-shadow: 0px 0px 10px black;
+           /* padding: 4px;*/
+        }
+        #home
+        {
+            color: orange;
+        }
+/*---------------------------navbar completed ---------------------------*/
+
+        .form-section{
+            height: 400px;
+            border: 2px solid rgb(255, 213, 213);
+            box-shadow: 0px 0px 5px orange;
+            border-radius: 10px;
+            width: 400px;
+            margin: 50px auto;
+            /*background-color: rgb(251, 239, 239)*/
+
+            background: linear-gradient(45deg,rgb(222, 181, 140),white);
+        }
+        input{
+            width:300px ;
+            padding: 10px;
+           /* border: none;
+            border-bottom: 2px dotted black;
+            outline: none;*/
+        }
+        .child{
+            text-align:center;
+            margin-top: 10px;
+
+        }
+        button{
+            padding: 7px;
+            background: linear-gradient(45deg,orange,yellow);
+            border: none;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+
+    <nav>
+        <a href="" id="home"><i class="fa-solid fa-house-user"></i>Home</a>
+        <a href=""><i class="fa-solid fa-book"></i>Courses</a>
+        <a href=""><i class="fa-solid fa-calendar-days"></i>Batches</a>
+        <a href=""><i class="fa-solid fa-map-location"></i>Enquiry</a>
+        <a href=""><i class="fa-solid fa-phone"></i>Contacts</a>
+        <a href=""><i class="fa-solid fa-graduation-cap"></i>Placements</a>
+    </nav>  
+    
+
+
+    <div class="form-section">
+        <form action="">
+            <div class = "child">
+                <input type = "text" placeholder="Enter the Full Name">
+            </div>
+             <div class = "child">
+                <input type = "email" placeholder="Enter the Email">
+            </div>
+             <div class = "child">
+                <input type = "number" placeholder="Enter the Mobile Number">
+            </div>
+             <div class = "child">
+                <input type = "text" placeholder="Required Training">
+            </div>
+             <div class = "child">
+                <textarea name = "" id = "" rows = "5" cols = "40" placeholder = "Enter your message"></textarea>
+            </div>
+             <div class = "child">
+               <button>send request</button>
+            </div>
+        </form>
+    </div>   
+</body>
+</html>

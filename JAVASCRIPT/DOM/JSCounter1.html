@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body,h2{
+            margin: 0px;
+        }
+        h2{
+            background-color: orange;
+            padding: 10px;
+            color: white;
+        }
+        div{
+            border: 2px solid black;
+            height: 200px;
+            width: 300px;
+            padding: 20px;
+            margin: 10px auto;
+            text-align: center;
+        }
+        #product-section
+        {
+            border: 2px solid black;
+            height: 200px;
+            width: 300px;
+            padding: 20px;
+            margin: 10px auto;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        button{
+            background-color: orange;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        button:hover{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>Js Counters</h2>
+    </nav>
+    <div id="product-section">
+       <h1>Counter:-
+       <span id="count-ele"></span></h1>
+       <button id="btn-ele">click here</button>
+    </div>
+    <script>
+        let count = 0;
+        let countele = document.getElementById('count-ele');
+        countele.textContent = count;
+
+        let btnEle = document.getElementById('btn-ele');
+        btnEle.addEventListener('click',change)
+        function change()
+        {
+            document.title = "click";
+             count++;
+            countele.textContent = count;
+
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+       let s1 = {
+        sid:101,
+        sname:"pallavi",
+        birthYear:2004,
+        calcAge:function()
+        {
+            console.log(this);
+            let d1 = new Date();
+            let currentYear = d1.getFullYear();
+            let age = currentYear-this.birthYear;
+            console.log("Age="+age);
+        }
+       }; 
+       console.log(s1);
+       console.log(s1.calcAge);
+       s1.calcAge();
+    </script>
+</head>
+<body>
+    <h1>Js Functions</h1>    
+</body>
+</html>

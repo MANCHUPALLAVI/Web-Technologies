@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Absolute Position</title>
+    <style>
+        .grand-parent{
+            height: 400px;
+            width: 400px;
+            border: 2px solid black;
+            padding: 50px;
+            position: relative;
+        }
+        .parent{
+            height: 300px;
+            width: 300px;
+            border: 2px solid black;
+            padding: 50px;
+            position: relative;
+            
+        }
+         .child{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            top: 100px;
+            position: absolute;
+        }
+    </style>
+</head>
+<body>
+    <div class = "grand-parent">
+        <div class = "parent">
+            <div class="child"></div>
+
+        </div>
+    </div>    
+</body>
+</html>

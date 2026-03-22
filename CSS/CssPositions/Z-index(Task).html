@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Z-index</title>
+    <style>
+        .container{
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            color: white;
+            font-size: 50px;
+            position: relative;
+            margin: 100px auto;
+        }
+        .items{
+            height: inherit;
+            width: inherit;
+            border: inherit;
+            position: absolute;
+            top : 0px;
+
+        }
+        #d1{
+            background-color: red;
+            z-index: 11;
+        }
+        #d2{
+            background-color: green;
+            z-index: 10;
+        }
+        #d3{
+            background-color: cyan;
+        }
+        #d4{
+            background-color: orange;
+            z-index: 50;
+        }
+
+    </style>
+</head>
+<body>
+    <div class = "container">
+        <div class="items" id="d1">1</div>
+        <div class="items" id="d2">2</div>
+        <div class="items" id="d3">3</div>
+        <div class="items" id="d4">4</div>
+    </div>   
+</body>
+</html>

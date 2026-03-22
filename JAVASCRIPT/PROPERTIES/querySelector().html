@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <div>
+        <h1 id = "course-ele">List Of Courses</h1>
+        <ol>
+            <li class = "c-1">HTML</li>
+            <li>CSS</li>
+            <li class = "c-1">JAVASCRIPT</li>
+        </ol>
+    </div>
+    <!--Script Code-->
+    <script>
+        let courseEle = document.getElementById('course-ele');
+        console.log(courseEle);
+
+        courseEle = document.querySelector('#course-ele');
+        console.log(courseEle);
+
+        courseEle = document.querySelector('.c-1');
+        console.log(courseEle);
+
+        courseEle = document.querySelectorAll('li');
+        console.log(courseEle);
+    </script>
+    
+</body>
+</html>

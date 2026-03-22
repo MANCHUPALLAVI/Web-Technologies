@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+</head>
+<body>
+    <div id = "display-ele">
+    </div>
+    <!--Script Code-->
+    <script>
+        let color = ["Black","Green","Brown"];
+        let str = "<ol>";
+        for(let color of colors)
+        {
+            //str = str+"<li>"+color+"</li>";
+            str = str+`<li>${color}</li>`;
+        }
+        str = str +"</ol>";
+        console.log(str);
+        let divTag = document.getElementById('display-ele');
+        divTag.innerHTML = str;
+    </script>
+</body>
+</html>

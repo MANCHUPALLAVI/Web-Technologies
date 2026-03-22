@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #d{
+            width: 300px;
+            height: 300px;
+            border: 2px solid;
+        }
+    </style>
+</head>
+<body>
+    <div id="d">
+
+    </div>
+    <button onclick="genCol()">generate color</button>
+
+    <script>
+        let dTag=document.getElementById('d');
+
+        function genCol(){
+            let r=Math.trunc((Math.random() * 1000)%256);
+           let g=Math.trunc((Math.random() * 1000)%256);
+           let b=Math.trunc((Math.random() * 1000)%256);
+           dTag.style.backgroundColor=`rgb(${r},${g},${b})`;
+        }
+    </script>
+</body>
+</html>

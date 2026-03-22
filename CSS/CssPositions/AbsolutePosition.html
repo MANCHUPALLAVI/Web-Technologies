@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Absolute Position</title>
+    <style>
+        .container{
+            border: 2px solid black;
+            height: 400px;
+            width: 400px;
+            margin: 50px auto;
+            border-radius: 10px;
+            position: relative;
+        }
+        .py,.jsp{
+            width: 100px;
+            height: 50px;
+            border: 2px solid black;
+        }
+        .jsp{
+            top: 0px;
+            right: 0px;
+            position: absolute;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="py">
+        </div>
+        <div class="jsp">
+        </div>
+    </div>   
+</body>
+</html>

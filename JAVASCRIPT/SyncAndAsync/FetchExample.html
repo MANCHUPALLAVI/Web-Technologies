@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <script>
+        function getData()
+        {
+            let p1 = fetch("https://jsonplaceholder.typicode.com/users");
+            let p2 = p1.then((res)=>
+            {
+                //console.log(res);
+                //console.log(res.body);
+                return res.json();
+            });
+            p2.then((data)=>
+            {
+                //console.log(data, typeof data);
+                console.log(data);
+                for(let user of data)
+                {
+                    //console.log(user);
+                    console.log(user.name);
+                }
+            });
+        }
+        getData();
+    </script>
+</head>
+<body>
+    <h1>Sync & Async Programming</h1>
+</body>
+</html>

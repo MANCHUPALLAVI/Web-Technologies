@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Document</title>
+    <style>
+        body,h2{
+            margin: 0px;
+        }
+        h2{
+            background-color: orange;
+            padding: 10px;
+            color: white;
+        }
+        div{
+            border: 2px solid black;
+            height: 200px;
+            width: 300px;
+            padding: 20px;
+            margin: 10px auto;
+            text-align: center;
+        }
+        #product-section
+        {
+            border: 2px solid black;
+            height: 200px;
+            width: 300px;
+            padding: 20px;
+            margin: 10px auto;
+            text-align: center;
+            box-sizing: border-box;
+        }
+
+        button{
+            background-color: orange;
+            border-radius: 10px;
+            padding: 10px;
+        }
+        button:hover{
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <nav>
+        <h2>Js Counter</h2>
+    </nav>
+    <div id = "product-section">
+        <h1>Count:-
+        <span id = "count-ele"></span></h1>
+        <button onclick="incCount()">Click Here</button>
+    </div>
+
+    <!--Script Code-->
+    <script>
+        let count = 0;
+        let countEle =  document.getElementById('count-ele');
+        countEle.textContent = count;
+        function incCount()
+        {
+            count++;
+            countEle.textContent = count;
+        }
+    </script>
+</body>
+</html>

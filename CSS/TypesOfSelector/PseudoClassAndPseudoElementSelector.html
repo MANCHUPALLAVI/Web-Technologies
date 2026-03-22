@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>PseudoClassAndPseudoElementSelector</title>
+    <style>
+        h1:hover{
+            background-color:rgb(202, 223, 202);
+            width:300px;
+            cursor: pointer;
+            /*transform: rotate(360deg);
+            transition: all 3s linear 0s;*/
+        }
+        h2{
+            font-size: 70px;
+            font-family: cursive;
+        }
+        /*span{
+            color: orange;
+        }*/
+        h2::first-letter{
+            color: orange;
+        }
+    </style>
+</head>
+<body>
+    <h1>This is Heading Tag</h1>
+    <h2>Jspiders</h2>
+    <h2><span>J</span>spiders</h2>
+</body>
+</html>

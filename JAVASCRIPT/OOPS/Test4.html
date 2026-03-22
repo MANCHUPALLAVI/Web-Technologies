@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+        let m1 = {mid : 101, mname : "KGF"};
+        let m2 = {mid : 102, mname : "Akhanda"};
+        function book(uName, seatNo)
+        {
+            console.log("Hey ${uName}, Your Ticket Has Been Confirmed For ${this.mname} Movie, With Seat Number ${seatNo}...");
+        }
+        //book("pallavi","D13");
+        book.call(m1,"pallavi","D13");
+        book.call(m2,"pavani","D14");
+
+        book.apply(m1,["pavani","D14"]);
+
+        /*let bookCopy = book.bind(m1,"pavani","D14");
+        console.log(bookCopy);
+        bookCopy();*/
+
+        let bookCopy = book.bind(m1,"pavani");
+        bookCopy("D14");
+        bookCopy("D15");
+        bookCopy("D16");
+    </script>
+</head>
+<body>
+    <h1>Js OOPS</h1>    
+</body>
+</html>

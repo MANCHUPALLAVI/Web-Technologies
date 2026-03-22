@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Document</title>
+    <script>
+    function Person(id,name,birthYear)
+    {
+        this.id = id;
+        this.name = name;
+        this.birthYear = birthYear;
+    }
+    function Employee(id,name,birthYear,desg,sal)
+    {
+        Person(this,id,name,birthYear)
+        this.desg = desg;
+        this.sal = sal;
+    }
+    let e1 = new Employee(101,"Pavani",2003,"Dev",250000);
+    console.log(e1);
+    </script>
+</head>
+<body>
+    <h1>Js OOPS</h1>    
+</body>
+</html>
